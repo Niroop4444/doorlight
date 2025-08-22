@@ -1,0 +1,2438 @@
+[
+  {
+    "id": "DRE #02015987",
+    "status": "active",
+    "agent": {
+      "id": "a2",
+      "name": "Jane Smith",
+      "phone": "+1 987 654 3210",
+      "email": "jane@example.com"
+    },
+    "price": 450000,
+    "overview": "A cozy 2-bedroom, 2-bathroom condo in the heart of San Jose. Features an open-concept living area with hardwood floors, a modern kitchen with stainless steel appliances, and a private balcony. Amenities include a community pool, fitness center, and assigned parking. Close to public transit and shopping centers.",
+    "address": {
+      "addressline": "101 Main Street #4B",
+      "city": "San Jose",
+      "state": "CA",
+      "zipcode": 95110
+    },
+    "coordinates": {
+      "latitude": 37.338208,
+      "longitude": -121.886329
+    },
+    "details": {
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1050,
+      "year_built": 2018,
+      "property_type": "Condo",
+      "cooling": "Central",
+      "annual_property_tax_rate": 1.1,
+      "parking": {
+        "annual_houseowner_insurance": 950,
+        "garage_y_n": false,
+        "carport_y_n": false,
+        "carport_spaces": 0
+      },
+      "interior": {
+        "bedroom_information": {
+          "bedrooms_total": 2
+        },
+        "bathroom_information": {
+          "bathrooms_total": 2
+        },
+        "heating_cooling_information": {
+          "cooling": "Central Forced Air",
+          "heating": "Central Forced Air"
+        },
+        "room_information": {
+          "room_family_room_features": "Combined with Living Room",
+          "room_dining_room_features": "Dining Area",
+          "room_kitchen_features": "Countertop Quartz, Island",
+          "appliances": "Cooktop Electric, Dishwasher, Microwave, Refrigerator",
+          "flooring": "Hardwood, Tile"
+        },
+        "living_area": 1050,
+        "building_area_total": 1050,
+        "building_area_source": "Assessor",
+        "stories": 1,
+        "accessibility_features": "Elevator, Ramps"
+      },
+      "exterior": {
+        "roof": "Built-up",
+        "lot_size_source": "Assessor",
+        "pool_features": "Community Facility"
+      },
+      "utilities": {
+        "utilities": "Sewer Connected",
+        "gas": "None",
+        "water_source": "Public",
+        "sewer": "Connected"
+      },
+      "location": {
+        "street_number": 101,
+        "street_name": "Main",
+        "street_suffix": "Street",
+        "unit_number": "4B",
+        "city": "San Jose",
+        "state_province": "CA",
+        "postal_code": 95110,
+        "county_parish": "Santa Clara",
+        "mls_area_major": "San Jose",
+        "cross_street": "Market Street",
+        "directions": "Near the intersection of Main and Market",
+        "elementry_school_district": "San Jose Unified",
+        "high_school_district": "San Jose Unified",
+        "hoa_information": {
+          "park_name": "City View Condos",
+          "pets_allowed": "Cats OK, Dogs OK"
+        },
+        "public_facts": {
+          "year_built": 2018,
+          "year_built_source": "Assessor",
+          "body_type": "Condo",
+          "made": "N/A",
+          "model": "N/A"
+        }
+      }
+    },
+    "property_images": [
+      {
+        "id": 11,
+        "url": "https://unsplash.com/photos/a-house-with-a-blue-front-door-and-a-brown-front-door-xaqsFfoEq3ohttps://picsum.photos/id/11/400/300",
+        "alt": "Interior image of a modern living room"
+      },
+      {
+        "id": 12,
+        "url": "https://picsum.photos/id/12/400/300",
+        "alt": "Image of a kitchen with quartz countertops"
+      },
+      {
+        "id": 13,
+        "url": "https://picsum.photos/id/13/400/300",
+        "alt": "Photo of a private balcony"
+      },
+      {
+        "id": 14,
+        "url": "https://picsum.photos/id/14/400/300",
+        "alt": "Image of the community pool"
+      }
+    ]
+  },
+  {
+    "id": "DRE #01974553",
+    "status": "active",
+    "agent": {
+      "id": "a1",
+      "name": "John Doe",
+      "phone": "+1 123 456 7890",
+      "email": "john@example.com"
+    },
+    "price": 350000,
+    "overview": "Welcome to this beautiful 3-bedroom, 2-bathroom mobile home locates within the Santa Clara Unified School District. The spacious kitchen is equipped with modern amenities including granite countertops, stainless steel Whirlpool appliances, Alderwood cabinets, a dishwasher, a microwave, oven range, pantry and refrigerator,The open floor plan includes a formal dining area,a combined kitchen/family room, providing ample space for family gatherings. Enjoy the ease of laminate flooring throughout the common area and cozy up in the living room. High ceilings and a walk-in closet add to the luxurious feel of the home. For your convenience, the house also features central forced air heating, central AC and ceiling fans for year-round comfort. The laundry area comes with a nearly new high quality washer and dryer, making move-in a breeze.Wheelchair lift in the carport area making it accessible if you have challenges with steps. Beautiful complex loaded with amenities for fun living. Pools * saunas * card rooms * exercise rm * Bar B Q area * large banquet hall. Central location in the heart of Silicon Valley * 1 block from light rail * Great location inside the park. Don't miss the opportunity to own this delightful home in the heart of Sunnyvale",
+    "address": {
+      "addressline": "1225 Vienna Drive #243",
+      "city": "Sunnyvale",
+      "state": "CA",
+      "zipcode": 94089
+    },
+    "coordinates": {
+      "latitude": 37.40236,
+      "longitude": -122.00156
+    },
+    "details": {
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1620,
+      "year_built": 2012,
+      "property_type": "Double-Wide-Mobile-Home",
+      "cooling": "CentralForcedAir",
+      "annual_property_tax_rate": 1.25,
+      "parking": {
+        "annual_houseowner_insurance": 1200,
+        "garage_y_n": false,
+        "carport_y_n": true,
+        "carport_spaces": 2
+      },
+      "interior": {
+        "bedroom_information": {
+          "bedrooms_total": 3
+        },
+        "bathroom_information": {
+          "bathrooms_total": 2
+        },
+        "heating_cooling_information": {
+          "cooling": "Centeral Forced Air",
+          "heating": "Centeral Forced Air"
+        },
+        "room_information": {
+          "room_family_room_features": "No Family Room",
+          "room_dining_room_features": "Dining L, Dining Area",
+          "room_kitchen_features": "Countertop Granite, Exhaust Fan",
+          "appliances": "Cooktop Gas, Dishwasher, Exhaust Fan, Garbage Disposal, Hood Over Range, Microwave, Oven Built In, Refrigerator, Washer Dryer",
+          "flooring": "Carpet, Laminate"
+        },
+        "living_area": 1620,
+        "building_area_total": 1620,
+        "building_area_source": "other",
+        "stories": 1,
+        "accessibility_features": "Grab Bars"
+      },
+      "exterior": {
+        "roof": "Composition",
+        "lot_size_source": "Assessor",
+        "pool_features": "Community Facility"
+      },
+      "utilities": {
+        "utilities": "Other",
+        "gas": "Individual Gas Meters, Other",
+        "water_source": "Other",
+        "sewer": "Connected"
+      },
+      "location": {
+        "street_number": 1225,
+        "street_name": "Vienna",
+        "street_suffix": "Drive",
+        "unit_number": 243,
+        "city": "Sunnyvale",
+        "state_province": "CA",
+        "postal_code": 94089,
+        "county_parish": "Santa Clara",
+        "mls_area_major": "Sunnyvale",
+        "cross_street": "Tasman",
+        "directions": "Off Tasman turn onto Vienna Drive, Turn right into Plaza Del Rey, make the first right turn, go one block turn left. Look for Space 243 on the left",
+        "elementry_school_district": "Sunnyvale",
+        "high_school_district": "Fremont Union High",
+        "hoa_information": {
+          "park_name": "Plaza Del Rey",
+          "pets_allowed": "Cats OK, Dogs OK, Number Limit, Yes"
+        },
+        "public_facts": {
+          "year_built": 2012,
+          "year_built_source": "Other",
+          "year_built_details": 6,
+          "body_type": "Double Wide",
+          "made": "Skyline",
+          "model": "Cottage Park"
+        }
+      }
+    },
+    "property_images": [
+      {
+        "id": 1,
+        "url": "https://picsum.photos/id/1/400/300",
+        "alt": "Random image of a property"
+      },
+      {
+        "id": 2,
+        "url": "https://picsum.photos/id/2/400/300",
+        "alt": "Random image of a property"
+      },
+      {
+        "id": 3,
+        "url": "https://picsum.photos/id/3/400/300",
+        "alt": "Random image of a property"
+      },
+      {
+        "id": 4,
+        "url": "https://picsum.photos/id/4/400/300",
+        "alt": "Random image of a property"
+      },
+      {
+        "id": 5,
+        "url": "https://picsum.photos/id/5/400/300",
+        "alt": "Random image of a property"
+      }
+    ]
+  },
+  {
+    "id": "DRE #02022801",
+    "status": "pending",
+    "agent": {
+      "id": "a3",
+      "name": "Michael Brown",
+      "phone": "+1 555 123 4567",
+      "email": "michael@example.com"
+    },
+    "price": 850000,
+    "overview": "Stunning 4-bedroom, 3-bathroom single-family home in the desirable neighborhood of Mountain View. This spacious property features an updated kitchen with high-end appliances, a large backyard perfect for entertaining, and a two-car garage. Easy access to local parks, schools, and major tech campuses.",
+    "address": {
+      "addressline": "789 Tech Avenue",
+      "city": "Mountain View",
+      "state": "CA",
+      "zipcode": 94043
+    },
+    "coordinates": {
+      "latitude": 37.386051,
+      "longitude": -122.083855
+    },
+    "details": {
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2500,
+      "year_built": 1995,
+      "property_type": "Single-Family",
+      "cooling": "Central",
+      "annual_property_tax_rate": 1.3,
+      "parking": {
+        "annual_houseowner_insurance": 1500,
+        "garage_y_n": true,
+        "carport_y_n": false,
+        "carport_spaces": 0
+      },
+      "interior": {
+        "bedroom_information": {
+          "bedrooms_total": 4
+        },
+        "bathroom_information": {
+          "bathrooms_total": 3
+        },
+        "heating_cooling_information": {
+          "cooling": "Central",
+          "heating": "Forced Air"
+        },
+        "room_information": {
+          "room_family_room_features": "Family Room",
+          "room_dining_room_features": "Formal Dining Room",
+          "room_kitchen_features": "High-end appliances, large island",
+          "appliances": "Oven, Microwave, Dishwasher, Refrigerator",
+          "flooring": "Hardwood, Carpet"
+        },
+        "living_area": 2500,
+        "building_area_total": 2500,
+        "building_area_source": "Assessor",
+        "stories": 2,
+        "accessibility_features": "None"
+      },
+      "exterior": {
+        "roof": "Shingle",
+        "lot_size_source": "Assessor",
+        "pool_features": "None"
+      },
+      "utilities": {
+        "utilities": "All Public",
+        "gas": "Public",
+        "water_source": "Public",
+        "sewer": "Connected"
+      },
+      "location": {
+        "street_number": 789,
+        "street_name": "Tech",
+        "street_suffix": "Avenue",
+        "unit_number": null,
+        "city": "Mountain View",
+        "state_province": "CA",
+        "postal_code": 94043,
+        "county_parish": "Santa Clara",
+        "mls_area_major": "Mountain View",
+        "cross_street": "Castro Street",
+        "directions": "Off Castro Street, near the Google campus",
+        "elementry_school_district": "Mountain View Whisman",
+        "high_school_district": "Mountain View-Los Altos Union High",
+        "hoa_information": {
+          "park_name": null,
+          "pets_allowed": "Yes"
+        },
+        "public_facts": {
+          "year_built": 1995,
+          "year_built_source": "Assessor",
+          "body_type": "Single-Family",
+          "made": null,
+          "model": null
+        }
+      }
+    },
+    "property_images": [
+      {
+        "id": 21,
+        "url": "https://picsum.photos/id/21/400/300",
+        "alt": "Exterior shot of a house"
+      },
+      {
+        "id": 22,
+        "url": "https://picsum.photos/id/22/400/300",
+        "alt": "Image of a modern kitchen"
+      },
+      {
+        "id": 23,
+        "url": "https://picsum.photos/id/23/400/300",
+        "alt": "Photo of a large backyard"
+      },
+      {
+        "id": 24,
+        "url": "https://picsum.photos/id/24/400/300",
+        "alt": "Image of the living room"
+      }
+    ]
+  },
+  {
+    "id": "DRE #02031122",
+    "status": "sold",
+    "agent": {
+      "id": "a4",
+      "name": "Sarah Miller",
+      "phone": "+1 888 777 6666",
+      "email": "sarah@example.com"
+    },
+    "price": 995000,
+    "overview": "Classic 3-bedroom, 2.5-bathroom bungalow in Palo Alto. This home boasts a beautiful garden, original hardwood floors, a cozy fireplace, and a detached guesthouse. Located on a quiet, tree-lined street with easy access to Stanford University and downtown Palo Alto.",
+    "address": {
+      "addressline": "567 Oak Avenue",
+      "city": "Palo Alto",
+      "state": "CA",
+      "zipcode": 94301
+    },
+    "coordinates": {
+      "latitude": 37.441883,
+      "longitude": -122.143019
+    },
+    "details": {
+      "beds": 3,
+      "baths": 3,
+      "sqft": 1800,
+      "year_built": 1955,
+      "property_type": "Bungalow",
+      "cooling": "None",
+      "annual_property_tax_rate": 1.5,
+      "parking": {
+        "annual_houseowner_insurance": 1800,
+        "garage_y_n": true,
+        "carport_y_n": false,
+        "carport_spaces": 0
+      },
+      "interior": {
+        "bedroom_information": {
+          "bedrooms_total": 3
+        },
+        "bathroom_information": {
+          "bathrooms_total": 2
+        },
+        "heating_cooling_information": {
+          "cooling": "None",
+          "heating": "Radiant Heat"
+        },
+        "room_information": {
+          "room_family_room_features": "No Family Room",
+          "room_dining_room_features": "Formal Dining Area",
+          "room_kitchen_features": "Vintage feel, good condition",
+          "appliances": "Stove, Oven",
+          "flooring": "Hardwood"
+        },
+        "living_area": 1800,
+        "building_area_total": 1800,
+        "building_area_source": "Assessor",
+        "stories": 1,
+        "accessibility_features": "None"
+      },
+      "exterior": {
+        "roof": "Clay Tile",
+        "lot_size_source": "Assessor",
+        "pool_features": "None"
+      },
+      "utilities": {
+        "utilities": "Public Utilities",
+        "gas": "Public",
+        "water_source": "Public",
+        "sewer": "Connected"
+      },
+      "location": {
+        "street_number": 567,
+        "street_name": "Oak",
+        "street_suffix": "Avenue",
+        "unit_number": null,
+        "city": "Palo Alto",
+        "state_province": "CA",
+        "postal_code": 94301,
+        "county_parish": "Santa Clara",
+        "mls_area_major": "Palo Alto",
+        "cross_street": "El Camino Real",
+        "directions": "From El Camino Real, turn onto Oak Avenue",
+        "elementry_school_district": "Palo Alto Unified",
+        "high_school_district": "Palo Alto Unified",
+        "hoa_information": {
+          "park_name": null,
+          "pets_allowed": "Yes"
+        },
+        "public_facts": {
+          "year_built": 1955,
+          "year_built_source": "Assessor",
+          "body_type": "Bungalow",
+          "made": null,
+          "model": null
+        }
+      }
+    },
+    "property_images": [
+      {
+        "id": 31,
+        "url": "https://picsum.photos/id/31/400/300",
+        "alt": "Exterior shot of a classic bungalow"
+      },
+      {
+        "id": 32,
+        "url": "https://picsum.photos/id/32/400/300",
+        "alt": "Image of a beautiful garden"
+      },
+      {
+        "id": 33,
+        "url": "https://picsum.photos/id/33/400/300",
+        "alt": "Photo of the living room with a fireplace"
+      }
+    ]
+  },
+  {
+    "id": "DRE #02045678",
+    "status": "active",
+    "agent": {
+      "id": "a5",
+      "name": "David Wilson",
+      "phone": "+1 415 987 6543",
+      "email": "david@example.com"
+    },
+    "price": 550000,
+    "overview": "Spacious 4-bedroom, 2-bathroom family home in Hayward with a large backyard and patio area. Features a recently updated kitchen, a separate dining area, and a bonus sunroom. The property is conveniently located near local schools, parks, and major highways.",
+    "address": {
+      "addressline": "1534 Cedar Lane",
+      "city": "Hayward",
+      "state": "CA",
+      "zipcode": 94541
+    },
+    "coordinates": {
+      "latitude": 37.668814,
+      "longitude": -122.080709
+    },
+    "details": {
+      "beds": 4,
+      "baths": 2,
+      "sqft": 2200,
+      "year_built": 1985,
+      "property_type": "Single-Family",
+      "cooling": "Central",
+      "annual_property_tax_rate": 1.2,
+      "parking": {
+        "annual_houseowner_insurance": 1300,
+        "garage_y_n": true,
+        "carport_y_n": false,
+        "carport_spaces": 0
+      },
+      "interior": {
+        "bedroom_information": {
+          "bedrooms_total": 4
+        },
+        "bathroom_information": {
+          "bathrooms_total": 2
+        },
+        "heating_cooling_information": {
+          "cooling": "Central",
+          "heating": "Forced Air"
+        },
+        "room_information": {
+          "room_family_room_features": "Family Room",
+          "room_dining_room_features": "Formal Dining Area",
+          "room_kitchen_features": "Updated countertops, new appliances",
+          "appliances": "Dishwasher, Oven, Microwave, Gas Range",
+          "flooring": "Laminate, Tile"
+        },
+        "living_area": 2200,
+        "building_area_total": 2200,
+        "building_area_source": "Assessor",
+        "stories": 1,
+        "accessibility_features": "None"
+      },
+      "exterior": {
+        "roof": "Shingle",
+        "lot_size_source": "Assessor",
+        "pool_features": "None"
+      },
+      "utilities": {
+        "utilities": "Public Utilities",
+        "gas": "Public",
+        "water_source": "Public",
+        "sewer": "Connected"
+      },
+      "location": {
+        "street_number": 1534,
+        "street_name": "Cedar",
+        "street_suffix": "Lane",
+        "unit_number": null,
+        "city": "Hayward",
+        "state_province": "CA",
+        "postal_code": 94541,
+        "county_parish": "Alameda",
+        "mls_area_major": "Hayward",
+        "cross_street": "Mission Blvd",
+        "directions": "East of Mission Blvd, near Hayward High School",
+        "elementry_school_district": "Hayward Unified",
+        "high_school_district": "Hayward Unified",
+        "hoa_information": {
+          "park_name": null,
+          "pets_allowed": "Yes"
+        },
+        "public_facts": {
+          "year_built": 1985,
+          "year_built_source": "Assessor",
+          "body_type": "Single-Family",
+          "made": null,
+          "model": null
+        }
+      }
+    },
+    "property_images": [
+      {
+        "id": 41,
+        "url": "https://picsum.photos/id/41/400/300",
+        "alt": "Exterior of a house with a large backyard"
+      },
+      {
+        "id": 42,
+        "url": "https://picsum.photos/id/42/400/300",
+        "alt": "Image of an updated kitchen"
+      },
+      {
+        "id": 43,
+        "url": "https://picsum.photos/id/43/400/300",
+        "alt": "Photo of the sunroom"
+      }
+    ]
+  },
+  {
+    "id": "DRE #02055678",
+    "status": "active",
+    "agent": {
+      "id": "a6",
+      "name": "Emily Chen",
+      "phone": "+1 408 555 1234",
+      "email": "emily@example.com"
+    },
+    "price": 1250000,
+    "overview": "Luxury 5-bedroom, 4-bathroom home in Cupertino. This property features a gourmet kitchen with a large island, a master suite with a walk-in closet, and a stunning backyard with a pool and hot tub. Top-rated schools and a short drive to Apple Park.",
+    "address": {
+      "addressline": "987 Silicon Valley Way",
+      "city": "Cupertino",
+      "state": "CA",
+      "zipcode": 95014
+    },
+    "coordinates": {
+      "latitude": 37.322998,
+      "longitude": -122.032182
+    },
+    "details": {
+      "beds": 5,
+      "baths": 4,
+      "sqft": 3200,
+      "year_built": 2005,
+      "property_type": "Single-Family",
+      "cooling": "Central",
+      "annual_property_tax_rate": 1.25,
+      "parking": {
+        "annual_houseowner_insurance": 2500,
+        "garage_y_n": true,
+        "carport_y_n": false,
+        "carport_spaces": 0
+      },
+      "interior": {
+        "bedroom_information": {
+          "bedrooms_total": 5
+        },
+        "bathroom_information": {
+          "bathrooms_total": 4
+        },
+        "heating_cooling_information": {
+          "cooling": "Central",
+          "heating": "Forced Air"
+        },
+        "room_information": {
+          "room_family_room_features": "Family Room",
+          "room_dining_room_features": "Formal Dining Room",
+          "room_kitchen_features": "Gourmet, Large Island, Pantry",
+          "appliances": "Dishwasher, Oven, Microwave, Gas Cooktop, Refrigerator",
+          "flooring": "Hardwood, Tile"
+        },
+        "living_area": 3200,
+        "building_area_total": 3200,
+        "building_area_source": "Assessor",
+        "stories": 2,
+        "accessibility_features": "None"
+      },
+      "exterior": {
+        "roof": "Shingle",
+        "lot_size_source": "Assessor",
+        "pool_features": "In-Ground Pool, Hot Tub"
+      },
+      "utilities": {
+        "utilities": "Public Utilities",
+        "gas": "Public",
+        "water_source": "Public",
+        "sewer": "Connected"
+      },
+      "location": {
+        "street_number": 987,
+        "street_name": "Silicon Valley",
+        "street_suffix": "Way",
+        "unit_number": null,
+        "city": "Cupertino",
+        "state_province": "CA",
+        "postal_code": 95014,
+        "county_parish": "Santa Clara",
+        "mls_area_major": "Cupertino",
+        "cross_street": "De Anza Blvd",
+        "directions": "Near Apple Park and De Anza College",
+        "elementry_school_district": "Cupertino Union",
+        "high_school_district": "Fremont Union High",
+        "hoa_information": {
+          "park_name": null,
+          "pets_allowed": "Yes"
+        },
+        "public_facts": {
+          "year_built": 2005,
+          "year_built_source": "Assessor",
+          "body_type": "Single-Family",
+          "made": null,
+          "model": null
+        }
+      }
+    },
+    "property_images": [
+      {
+        "id": 51,
+        "url": "https://picsum.photos/id/51/400/300",
+        "alt": "Exterior of a luxury home"
+      },
+      {
+        "id": 52,
+        "url": "https://picsum.photos/id/52/400/300",
+        "alt": "Image of a gourmet kitchen"
+      },
+      {
+        "id": 53,
+        "url": "https://picsum.photos/id/53/400/300",
+        "alt": "Photo of the backyard pool"
+      }
+    ]
+  },
+  {
+    "id": "DRE #02066789",
+    "status": "active",
+    "agent": {
+      "id": "a7",
+      "name": "Chris Green",
+      "phone": "+1 650 444 3333",
+      "email": "chris@example.com"
+    },
+    "price": 725000,
+    "overview": "Charming 3-bedroom, 2-bathroom townhouse in Foster City. This home has been meticulously maintained and features a large living room, a modern kitchen with granite countertops, and a private patio. Community amenities include a swimming pool, tennis courts, and a playground.",
+    "address": {
+      "addressline": "123 Waterway Blvd #15",
+      "city": "Foster City",
+      "state": "CA",
+      "zipcode": 94404
+    },
+    "coordinates": {
+      "latitude": 37.558451,
+      "longitude": -122.271373
+    },
+    "details": {
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1400,
+      "year_built": 2000,
+      "property_type": "Townhouse",
+      "cooling": "Central",
+      "annual_property_tax_rate": 1.25,
+      "parking": {
+        "annual_houseowner_insurance": 1100,
+        "garage_y_n": true,
+        "carport_y_n": false,
+        "carport_spaces": 0
+      },
+      "interior": {
+        "bedroom_information": {
+          "bedrooms_total": 3
+        },
+        "bathroom_information": {
+          "bathrooms_total": 2
+        },
+        "heating_cooling_information": {
+          "cooling": "Central",
+          "heating": "Forced Air"
+        },
+        "room_information": {
+          "room_family_room_features": "None",
+          "room_dining_room_features": "Dining Area",
+          "room_kitchen_features": "Granite Countertops, Pantry",
+          "appliances": "Dishwasher, Microwave, Range, Refrigerator",
+          "flooring": "Hardwood, Carpet"
+        },
+        "living_area": 1400,
+        "building_area_total": 1400,
+        "building_area_source": "Assessor",
+        "stories": 2,
+        "accessibility_features": "None"
+      },
+      "exterior": {
+        "roof": "Composition",
+        "lot_size_source": "Assessor",
+        "pool_features": "Community Pool"
+      },
+      "utilities": {
+        "utilities": "Public Utilities",
+        "gas": "Public",
+        "water_source": "Public",
+        "sewer": "Connected"
+      },
+      "location": {
+        "street_number": 123,
+        "street_name": "Waterway",
+        "street_suffix": "Blvd",
+        "unit_number": "15",
+        "city": "Foster City",
+        "state_province": "CA",
+        "postal_code": 94404,
+        "county_parish": "San Mateo",
+        "mls_area_major": "Foster City",
+        "cross_street": "Highway 92",
+        "directions": "Near the intersection of Waterway Blvd and Highway 92",
+        "elementry_school_district": "Foster City Elementary",
+        "high_school_district": "San Mateo Union High",
+        "hoa_information": {
+          "park_name": "Lagoon View",
+          "pets_allowed": "Yes"
+        },
+        "public_facts": {
+          "year_built": 2000,
+          "year_built_source": "Assessor",
+          "body_type": "Townhouse",
+          "made": null,
+          "model": null
+        }
+      }
+    },
+    "property_images": [
+      {
+        "id": 61,
+        "url": "https://picsum.photos/id/61/400/300",
+        "alt": "Exterior of a townhouse"
+      },
+      {
+        "id": 62,
+        "url": "https://picsum.photos/id/62/400/300",
+        "alt": "Image of the living room"
+      },
+      {
+        "id": 63,
+        "url": "https://picsum.photos/id/63/400/300",
+        "alt": "Photo of the community pool"
+      }
+    ]
+  },
+  {
+    "id": "DRE #02077890",
+    "status": "active",
+    "agent": {
+      "id": "a8",
+      "name": "Olivia White",
+      "phone": "+1 408 888 9999",
+      "email": "olivia@example.com"
+    },
+    "price": 600000,
+    "overview": "Beautifully maintained 3-bedroom, 2-bathroom home in Santa Clara with an open floor plan and a large backyard. The kitchen has been updated with granite countertops and stainless steel appliances. Conveniently located near shopping, dining, and major tech employers.",
+    "address": {
+      "addressline": "741 Willow Street",
+      "city": "Santa Clara",
+      "state": "CA",
+      "zipcode": 95050
+    },
+    "coordinates": {
+      "latitude": 37.354107,
+      "longitude": -121.955238
+    },
+    "details": {
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1550,
+      "year_built": 1978,
+      "property_type": "Single-Family",
+      "cooling": "Central",
+      "annual_property_tax_rate": 1.25,
+      "parking": {
+        "annual_houseowner_insurance": 1200,
+        "garage_y_n": true,
+        "carport_y_n": false,
+        "carport_spaces": 0
+      },
+      "interior": {
+        "bedroom_information": {
+          "bedrooms_total": 3
+        },
+        "bathroom_information": {
+          "bathrooms_total": 2
+        },
+        "heating_cooling_information": {
+          "cooling": "Central",
+          "heating": "Forced Air"
+        },
+        "room_information": {
+          "room_family_room_features": "Family Room",
+          "room_dining_room_features": "Dining Area",
+          "room_kitchen_features": "Updated Countertops, Stainless Steel Appliances",
+          "appliances": "Dishwasher, Oven, Microwave, Refrigerator",
+          "flooring": "Hardwood, Laminate"
+        },
+        "living_area": 1550,
+        "building_area_total": 1550,
+        "building_area_source": "Assessor",
+        "stories": 1,
+        "accessibility_features": "None"
+      },
+      "exterior": {
+        "roof": "Composition",
+        "lot_size_source": "Assessor",
+        "pool_features": "None"
+      },
+      "utilities": {
+        "utilities": "Public Utilities",
+        "gas": "Public",
+        "water_source": "Public",
+        "sewer": "Connected"
+      },
+      "location": {
+        "street_number": 741,
+        "street_name": "Willow",
+        "street_suffix": "Street",
+        "unit_number": null,
+        "city": "Santa Clara",
+        "state_province": "CA",
+        "postal_code": 95050,
+        "county_parish": "Santa Clara",
+        "mls_area_major": "Santa Clara",
+        "cross_street": "Homestead Road",
+        "directions": "Near Homestead Road and San Tomas Expressway",
+        "elementry_school_district": "Santa Clara Unified",
+        "high_school_district": "Santa Clara Unified",
+        "hoa_information": {
+          "park_name": null,
+          "pets_allowed": "Yes"
+        },
+        "public_facts": {
+          "year_built": 1978,
+          "year_built_source": "Assessor",
+          "body_type": "Single-Family",
+          "made": null,
+          "model": null
+        }
+      }
+    },
+    "property_images": [
+      {
+        "id": 71,
+        "url": "https://picsum.photos/id/71/400/300",
+        "alt": "Exterior of a house"
+      },
+      {
+        "id": 72,
+        "url": "https://picsum.photos/id/72/400/300",
+        "alt": "Image of the living room"
+      },
+      {
+        "id": 73,
+        "url": "https://picsum.photos/id/73/400/300",
+        "alt": "Photo of the updated kitchen"
+      }
+    ]
+  },
+  {
+    "id": "DRE #02088901",
+    "status": "active",
+    "agent": {
+      "id": "a9",
+      "name": "Daniel Taylor",
+      "phone": "+1 408 111 2222",
+      "email": "daniel@example.com"
+    },
+    "price": 1750000,
+    "overview": "Modern 4-bedroom, 3.5-bathroom new construction home in Los Gatos. This property boasts a sleek, contemporary design with floor-to-ceiling windows, smart home technology, and a rooftop deck with panoramic views. Located in a tranquil setting with easy access to hiking trails and downtown.",
+    "address": {
+      "addressline": "567 Hillside Drive",
+      "city": "Los Gatos",
+      "state": "CA",
+      "zipcode": 95030
+    },
+    "coordinates": {
+      "latitude": 37.236173,
+      "longitude": -121.967584
+    },
+    "details": {
+      "beds": 4,
+      "baths": 4,
+      "sqft": 3500,
+      "year_built": 2023,
+      "property_type": "Single-Family",
+      "cooling": "Central",
+      "annual_property_tax_rate": 1.25,
+      "parking": {
+        "annual_houseowner_insurance": 3000,
+        "garage_y_n": true,
+        "carport_y_n": false,
+        "carport_spaces": 0
+      },
+      "interior": {
+        "bedroom_information": {
+          "bedrooms_total": 4
+        },
+        "bathroom_information": {
+          "bathrooms_total": 3
+        },
+        "heating_cooling_information": {
+          "cooling": "Central",
+          "heating": "Radiant Floor"
+        },
+        "room_information": {
+          "room_family_room_features": "Family Room",
+          "room_dining_room_features": "Dining Area, Open Concept",
+          "room_kitchen_features": "High-end Appliances, Quartz Countertops",
+          "appliances": "Dishwasher, Wine Cooler, Oven, Microwave, Refrigerator",
+          "flooring": "Hardwood, Tile"
+        },
+        "living_area": 3500,
+        "building_area_total": 3500,
+        "building_area_source": "Builder",
+        "stories": 2,
+        "accessibility_features": "None"
+      },
+      "exterior": {
+        "roof": "Flat",
+        "lot_size_source": "Builder",
+        "pool_features": "None"
+      },
+      "utilities": {
+        "utilities": "Public Utilities",
+        "gas": "Public",
+        "water_source": "Public",
+        "sewer": "Connected"
+      },
+      "location": {
+        "street_number": 567,
+        "street_name": "Hillside",
+        "street_suffix": "Drive",
+        "unit_number": null,
+        "city": "Los Gatos",
+        "state_province": "CA",
+        "postal_code": 95030,
+        "county_parish": "Santa Clara",
+        "mls_area_major": "Los Gatos",
+        "cross_street": "Highway 17",
+        "directions": "Take Highway 17 exit to Los Gatos",
+        "elementry_school_district": "Los Gatos Union",
+        "high_school_district": "Los Gatos-Saratoga Union High",
+        "hoa_information": {
+          "park_name": null,
+          "pets_allowed": "Yes"
+        },
+        "public_facts": {
+          "year_built": 2023,
+          "year_built_source": "Builder",
+          "body_type": "Single-Family",
+          "made": null,
+          "model": null
+        }
+      }
+    },
+    "property_images": [
+      {
+        "id": 81,
+        "url": "https://picsum.photos/id/81/400/300",
+        "alt": "Exterior of a modern home"
+      },
+      {
+        "id": 82,
+        "url": "https://picsum.photos/id/82/400/300",
+        "alt": "Image of a contemporary kitchen"
+      },
+      {
+        "id": 83,
+        "url": "https://picsum.photos/id/83/400/300",
+        "alt": "Photo of a living room with floor-to-ceiling windows"
+      }
+    ]
+  },
+  {
+    "id": "DRE #02099012",
+    "status": "active",
+    "agent": {
+      "id": "a10",
+      "name": "Jessica Lee",
+      "phone": "+1 650 777 8888",
+      "email": "jessica@example.com"
+    },
+    "price": 950000,
+    "overview": "Stunning 4-bedroom, 3-bathroom home in San Mateo with a beautiful backyard. Features a large living room, a modern kitchen with a center island, and a separate family room. Great for families and entertaining guests. Close to parks and schools.",
+    "address": {
+      "addressline": "456 Skyline Blvd",
+      "city": "San Mateo",
+      "state": "CA",
+      "zipcode": 94403
+    },
+    "coordinates": {
+      "latitude": 37.554167,
+      "longitude": -122.313056
+    },
+    "details": {
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2400,
+      "year_built": 1990,
+      "property_type": "Single-Family",
+      "cooling": "Central",
+      "annual_property_tax_rate": 1.25,
+      "parking": {
+        "annual_houseowner_insurance": 1400,
+        "garage_y_n": true,
+        "carport_y_n": false,
+        "carport_spaces": 0
+      },
+      "interior": {
+        "bedroom_information": {
+          "bedrooms_total": 4
+        },
+        "bathroom_information": {
+          "bathrooms_total": 3
+        },
+        "heating_cooling_information": {
+          "cooling": "Central",
+          "heating": "Forced Air"
+        },
+        "room_information": {
+          "room_family_room_features": "Family Room",
+          "room_dining_room_features": "Formal Dining Area",
+          "room_kitchen_features": "Center Island, Pantry",
+          "appliances": "Dishwasher, Oven, Microwave, Refrigerator",
+          "flooring": "Hardwood, Carpet"
+        },
+        "living_area": 2400,
+        "building_area_total": 2400,
+        "building_area_source": "Assessor",
+        "stories": 2,
+        "accessibility_features": "None"
+      },
+      "exterior": {
+        "roof": "Composition",
+        "lot_size_source": "Assessor",
+        "pool_features": "None"
+      },
+      "utilities": {
+        "utilities": "Public Utilities",
+        "gas": "Public",
+        "water_source": "Public",
+        "sewer": "Connected"
+      },
+      "location": {
+        "street_number": 456,
+        "street_name": "Skyline",
+        "street_suffix": "Blvd",
+        "unit_number": null,
+        "city": "San Mateo",
+        "state_province": "CA",
+        "postal_code": 94403,
+        "county_parish": "San Mateo",
+        "mls_area_major": "San Mateo",
+        "cross_street": "Highway 92",
+        "directions": "Near the intersection of Skyline and Highway 92",
+        "elementry_school_district": "San Mateo-Foster City",
+        "high_school_district": "San Mateo Union High",
+        "hoa_information": {
+          "park_name": null,
+          "pets_allowed": "Yes"
+        },
+        "public_facts": {
+          "year_built": 1990,
+          "year_built_source": "Assessor",
+          "body_type": "Single-Family",
+          "made": null,
+          "model": null
+        }
+      }
+    },
+    "property_images": [
+      {
+        "id": 91,
+        "url": "https://picsum.photos/id/91/400/300",
+        "alt": "Exterior of a house"
+      },
+      {
+        "id": 92,
+        "url": "https://picsum.photos/id/92/400/300",
+        "alt": "Image of the living room"
+      },
+      {
+        "id": 93,
+        "url": "https://picsum.photos/id/93/400/300",
+        "alt": "Photo of the backyard"
+      }
+    ]
+  },
+  {
+    "id": "DRE #02100123",
+    "status": "active",
+    "agent": {
+      "id": "a11",
+      "name": "Andrew Jones",
+      "phone": "+1 408 333 4444",
+      "email": "andrew@example.com"
+    },
+    "price": 890000,
+    "overview": "Spacious 4-bedroom, 3-bathroom home in Gilroy with a large lot and a private pool. Features a formal dining room, a separate family room with a fireplace, and a large master suite. Perfect for a family that enjoys outdoor living.",
+    "address": {
+      "addressline": "789 Vineyard Road",
+      "city": "Gilroy",
+      "state": "CA",
+      "zipcode": 95020
+    },
+    "coordinates": {
+      "latitude": 37.005513,
+      "longitude": -121.564771
+    },
+    "details": {
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2700,
+      "year_built": 2002,
+      "property_type": "Single-Family",
+      "cooling": "Central",
+      "annual_property_tax_rate": 1.1,
+      "parking": {
+        "annual_houseowner_insurance": 1600,
+        "garage_y_n": true,
+        "carport_y_n": false,
+        "carport_spaces": 0
+      },
+      "interior": {
+        "bedroom_information": {
+          "bedrooms_total": 4
+        },
+        "bathroom_information": {
+          "bathrooms_total": 3
+        },
+        "heating_cooling_information": {
+          "cooling": "Central",
+          "heating": "Forced Air"
+        },
+        "room_information": {
+          "room_family_room_features": "Family Room, Fireplace",
+          "room_dining_room_features": "Formal Dining Room",
+          "room_kitchen_features": "Large Island, Pantry",
+          "appliances": "Dishwasher, Oven, Microwave, Refrigerator, Stove",
+          "flooring": "Hardwood, Carpet"
+        },
+        "living_area": 2700,
+        "building_area_total": 2700,
+        "building_area_source": "Assessor",
+        "stories": 2,
+        "accessibility_features": "None"
+      },
+      "exterior": {
+        "roof": "Composition",
+        "lot_size_source": "Assessor",
+        "pool_features": "In-Ground Pool"
+      },
+      "utilities": {
+        "utilities": "Public Utilities",
+        "gas": "Public",
+        "water_source": "Public",
+        "sewer": "Connected"
+      },
+      "location": {
+        "street_number": 789,
+        "street_name": "Vineyard",
+        "street_suffix": "Road",
+        "unit_number": null,
+        "city": "Gilroy",
+        "state_province": "CA",
+        "postal_code": 95020,
+        "county_parish": "Santa Clara",
+        "mls_area_major": "Gilroy",
+        "cross_street": "Monterey Street",
+        "directions": "Near the intersection of Vineyard and Monterey",
+        "elementry_school_district": "Gilroy Unified",
+        "high_school_district": "Gilroy Unified",
+        "hoa_information": {
+          "park_name": null,
+          "pets_allowed": "Yes"
+        },
+        "public_facts": {
+          "year_built": 2002,
+          "year_built_source": "Assessor",
+          "body_type": "Single-Family",
+          "made": null,
+          "model": null
+        }
+      }
+    },
+    "property_images": [
+      {
+        "id": 101,
+        "url": "https://picsum.photos/id/101/400/300",
+        "alt": "Exterior of a house"
+      },
+      {
+        "id": 102,
+        "url": "https://picsum.photos/id/102/400/300",
+        "alt": "Image of the backyard pool"
+      },
+      {
+        "id": 103,
+        "url": "https://picsum.photos/id/103/400/300",
+        "alt": "Photo of the family room"
+      }
+    ]
+  },
+  {
+    "id": "DRE #02111234",
+    "status": "active",
+    "agent": {
+      "id": "a12",
+      "name": "Megan Clark",
+      "phone": "+1 650 222 5555",
+      "email": "megan@example.com"
+    },
+    "price": 625000,
+    "overview": "Charming 2-bedroom, 2-bathroom cottage in Redwood City. This home features a cozy living room with a fireplace, a quaint kitchen with original cabinetry, and a private garden. Perfect for a small family or a couple looking for a quiet retreat.",
+    "address": {
+      "addressline": "1534 Redwood Avenue",
+      "city": "Redwood City",
+      "state": "CA",
+      "zipcode": 94061
+    },
+    "coordinates": {
+      "latitude": 37.48521,
+      "longitude": -122.23635
+    },
+    "details": {
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1200,
+      "year_built": 1945,
+      "property_type": "Cottage",
+      "cooling": "Window AC",
+      "annual_property_tax_rate": 1.2,
+      "parking": {
+        "annual_houseowner_insurance": 1000,
+        "garage_y_n": false,
+        "carport_y_n": true,
+        "carport_spaces": 1
+      },
+      "interior": {
+        "bedroom_information": {
+          "bedrooms_total": 2
+        },
+        "bathroom_information": {
+          "bathrooms_total": 2
+        },
+        "heating_cooling_information": {
+          "cooling": "Window AC",
+          "heating": "Forced Air"
+        },
+        "room_information": {
+          "room_family_room_features": "None",
+          "room_dining_room_features": "Dining Area",
+          "room_kitchen_features": "Original Cabinetry",
+          "appliances": "Stove, Oven, Refrigerator",
+          "flooring": "Hardwood"
+        },
+        "living_area": 1200,
+        "building_area_total": 1200,
+        "building_area_source": "Assessor",
+        "stories": 1,
+        "accessibility_features": "None"
+      },
+      "exterior": {
+        "roof": "Composition",
+        "lot_size_source": "Assessor",
+        "pool_features": "None"
+      },
+      "utilities": {
+        "utilities": "Public Utilities",
+        "gas": "Public",
+        "water_source": "Public",
+        "sewer": "Connected"
+      },
+      "location": {
+        "street_number": 1534,
+        "street_name": "Redwood",
+        "street_suffix": "Avenue",
+        "unit_number": null,
+        "city": "Redwood City",
+        "state_province": "CA",
+        "postal_code": 94061,
+        "county_parish": "San Mateo",
+        "mls_area_major": "Redwood City",
+        "cross_street": "Broadway",
+        "directions": "Near the intersection of Redwood and Broadway",
+        "elementry_school_district": "Redwood City Elementary",
+        "high_school_district": "Sequoia Union High",
+        "hoa_information": {
+          "park_name": null,
+          "pets_allowed": "Yes"
+        },
+        "public_facts": {
+          "year_built": 1945,
+          "year_built_source": "Assessor",
+          "body_type": "Cottage",
+          "made": null,
+          "model": null
+        }
+      }
+    },
+    "property_images": [
+      {
+        "id": 111,
+        "url": "https://picsum.photos/id/111/400/300",
+        "alt": "Exterior of a cozy cottage"
+      },
+      {
+        "id": 112,
+        "url": "https://picsum.photos/id/112/400/300",
+        "alt": "Image of the living room with a fireplace"
+      },
+      {
+        "id": 113,
+        "url": "https://picsum.photos/id/113/400/300",
+        "alt": "Photo of the private garden"
+      }
+    ]
+  },
+  {
+    "id": "DRE #02122345",
+    "status": "active",
+    "agent": {
+      "id": "a13",
+      "name": "Ryan Johnson",
+      "phone": "+1 408 555 6666",
+      "email": "ryan@example.com"
+    },
+    "price": 750000,
+    "overview": "Spacious 3-bedroom, 2-bathroom home in Milpitas with an open floor plan and a large backyard. The kitchen has been updated with granite countertops and stainless steel appliances. Conveniently located near shopping, dining, and major tech employers.",
+    "address": {
+      "addressline": "789 Great Mall Parkway",
+      "city": "Milpitas",
+      "state": "CA",
+      "zipcode": 95035
+    },
+    "coordinates": {
+      "latitude": 37.420615,
+      "longitude": -121.888062
+    },
+    "details": {
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1700,
+      "year_built": 1998,
+      "property_type": "Single-Family",
+      "cooling": "Central",
+      "annual_property_tax_rate": 1.25,
+      "parking": {
+        "annual_houseowner_insurance": 1200,
+        "garage_y_n": true,
+        "carport_y_n": false,
+        "carport_spaces": 0
+      },
+      "interior": {
+        "bedroom_information": {
+          "bedrooms_total": 3
+        },
+        "bathroom_information": {
+          "bathrooms_total": 2
+        },
+        "heating_cooling_information": {
+          "cooling": "Central",
+          "heating": "Forced Air"
+        },
+        "room_information": {
+          "room_family_room_features": "Family Room",
+          "room_dining_room_features": "Dining Area",
+          "room_kitchen_features": "Updated Countertops, Stainless Steel Appliances",
+          "appliances": "Dishwasher, Oven, Microwave, Refrigerator",
+          "flooring": "Hardwood, Laminate"
+        },
+        "living_area": 1700,
+        "building_area_total": 1700,
+        "building_area_source": "Assessor",
+        "stories": 1,
+        "accessibility_features": "None"
+      },
+      "exterior": {
+        "roof": "Composition",
+        "lot_size_source": "Assessor",
+        "pool_features": "None"
+      },
+      "utilities": {
+        "utilities": "Public Utilities",
+        "gas": "Public",
+        "water_source": "Public",
+        "sewer": "Connected"
+      },
+      "location": {
+        "street_number": 789,
+        "street_name": "Great Mall",
+        "street_suffix": "Parkway",
+        "unit_number": null,
+        "city": "Milpitas",
+        "state_province": "CA",
+        "postal_code": 95035,
+        "county_parish": "Santa Clara",
+        "mls_area_major": "Milpitas",
+        "cross_street": "I-880",
+        "directions": "Near the Great Mall and I-880",
+        "elementry_school_district": "Milpitas Unified",
+        "high_school_district": "Milpitas Unified",
+        "hoa_information": {
+          "park_name": null,
+          "pets_allowed": "Yes"
+        },
+        "public_facts": {
+          "year_built": 1998,
+          "year_built_source": "Assessor",
+          "body_type": "Single-Family",
+          "made": null,
+          "model": null
+        }
+      }
+    },
+    "property_images": [
+      {
+        "id": 121,
+        "url": "https://picsum.photos/id/121/400/300",
+        "alt": "Exterior of a house"
+      },
+      {
+        "id": 122,
+        "url": "https://picsum.photos/id/122/400/300",
+        "alt": "Image of the living room"
+      },
+      {
+        "id": 123,
+        "url": "https://picsum.photos/id/123/400/300",
+        "alt": "Photo of the backyard"
+      }
+    ]
+  },
+  {
+    "id": "DRE #02133456",
+    "status": "active",
+    "agent": {
+      "id": "a14",
+      "name": "Sophia Rodriguez",
+      "phone": "+1 408 999 0000",
+      "email": "sophia@example.com"
+    },
+    "price": 1100000,
+    "overview": "Stunning 4-bedroom, 3-bathroom home in Saratoga with a spacious layout and a beautiful backyard. The kitchen has been updated with high-end appliances, and the master suite has a large walk-in closet. Top-rated schools and a short drive to downtown Saratoga.",
+    "address": {
+      "addressline": "123 Fruitvale Avenue",
+      "city": "Saratoga",
+      "state": "CA",
+      "zipcode": 95070
+    },
+    "coordinates": {
+      "latitude": 37.260589,
+      "longitude": -122.022944
+    },
+    "details": {
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2800,
+      "year_built": 2000,
+      "property_type": "Single-Family",
+      "cooling": "Central",
+      "annual_property_tax_rate": 1.25,
+      "parking": {
+        "annual_houseowner_insurance": 1800,
+        "garage_y_n": true,
+        "carport_y_n": false,
+        "carport_spaces": 0
+      },
+      "interior": {
+        "bedroom_information": {
+          "bedrooms_total": 4
+        },
+        "bathroom_information": {
+          "bathrooms_total": 3
+        },
+        "heating_cooling_information": {
+          "cooling": "Central",
+          "heating": "Forced Air"
+        },
+        "room_information": {
+          "room_family_room_features": "Family Room",
+          "room_dining_room_features": "Formal Dining Room",
+          "room_kitchen_features": "High-end Appliances, Island",
+          "appliances": "Dishwasher, Oven, Microwave, Refrigerator, Stove",
+          "flooring": "Hardwood, Tile"
+        },
+        "living_area": 2800,
+        "building_area_total": 2800,
+        "building_area_source": "Assessor",
+        "stories": 2,
+        "accessibility_features": "None"
+      },
+      "exterior": {
+        "roof": "Composition",
+        "lot_size_source": "Assessor",
+        "pool_features": "None"
+      },
+      "utilities": {
+        "utilities": "Public Utilities",
+        "gas": "Public",
+        "water_source": "Public",
+        "sewer": "Connected"
+      },
+      "location": {
+        "street_number": 123,
+        "street_name": "Fruitvale",
+        "street_suffix": "Avenue",
+        "unit_number": null,
+        "city": "Saratoga",
+        "state_province": "CA",
+        "postal_code": 95070,
+        "county_parish": "Santa Clara",
+        "mls_area_major": "Saratoga",
+        "cross_street": "Saratoga Avenue",
+        "directions": "Near Saratoga Avenue and Highway 85",
+        "elementry_school_district": "Saratoga Union",
+        "high_school_district": "Los Gatos-Saratoga Union High",
+        "hoa_information": {
+          "park_name": null,
+          "pets_allowed": "Yes"
+        },
+        "public_facts": {
+          "year_built": 2000,
+          "year_built_source": "Assessor",
+          "body_type": "Single-Family",
+          "made": null,
+          "model": null
+        }
+      }
+    },
+    "property_images": [
+      {
+        "id": 131,
+        "url": "https://picsum.photos/id/131/400/300",
+        "alt": "Exterior of a house"
+      },
+      {
+        "id": 132,
+        "url": "https://picsum.photos/id/132/400/300",
+        "alt": "Image of the living room"
+      },
+      {
+        "id": 133,
+        "url": "https://picsum.photos/id/133/400/300",
+        "alt": "Photo of the backyard"
+      }
+    ]
+  },
+  {
+    "id": "DRE #02144567",
+    "status": "active",
+    "agent": {
+      "id": "a15",
+      "name": "William Chen",
+      "phone": "+1 408 777 8888",
+      "email": "william@example.com"
+    },
+    "price": 995000,
+    "overview": "Stunning 4-bedroom, 3-bathroom home in San Ramon with a beautiful backyard. Features a large living room, a modern kitchen with a center island, and a separate family room. Great for families and entertaining guests. Close to parks and schools.",
+    "address": {
+      "addressline": "456 Crow Canyon Road",
+      "city": "San Ramon",
+      "state": "CA",
+      "zipcode": 94583
+    },
+    "coordinates": {
+      "latitude": 37.777091,
+      "longitude": -121.978516
+    },
+    "details": {
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2400,
+      "year_built": 1990,
+      "property_type": "Single-Family",
+      "cooling": "Central",
+      "annual_property_tax_rate": 1.25,
+      "parking": {
+        "annual_houseowner_insurance": 1400,
+        "garage_y_n": true,
+        "carport_y_n": false,
+        "carport_spaces": 0
+      },
+      "interior": {
+        "bedroom_information": {
+          "bedrooms_total": 4
+        },
+        "bathroom_information": {
+          "bathrooms_total": 3
+        },
+        "heating_cooling_information": {
+          "cooling": "Central",
+          "heating": "Forced Air"
+        },
+        "room_information": {
+          "room_family_room_features": "Family Room",
+          "room_dining_room_features": "Formal Dining Area",
+          "room_kitchen_features": "Center Island, Pantry",
+          "appliances": "Dishwasher, Oven, Microwave, Refrigerator",
+          "flooring": "Hardwood, Carpet"
+        },
+        "living_area": 2400,
+        "building_area_total": 2400,
+        "building_area_source": "Assessor",
+        "stories": 2,
+        "accessibility_features": "None"
+      },
+      "exterior": {
+        "roof": "Composition",
+        "lot_size_source": "Assessor",
+        "pool_features": "None"
+      },
+      "utilities": {
+        "utilities": "Public Utilities",
+        "gas": "Public",
+        "water_source": "Public",
+        "sewer": "Connected"
+      },
+      "location": {
+        "street_number": 456,
+        "street_name": "Crow Canyon",
+        "street_suffix": "Road",
+        "unit_number": null,
+        "city": "San Ramon",
+        "state_province": "CA",
+        "postal_code": 94583,
+        "county_parish": "Contra Costa",
+        "mls_area_major": "San Ramon",
+        "cross_street": "Highway 680",
+        "directions": "Near the intersection of Crow Canyon and Highway 680",
+        "elementry_school_district": "San Ramon Valley Unified",
+        "high_school_district": "San Ramon Valley Unified",
+        "hoa_information": {
+          "park_name": null,
+          "pets_allowed": "Yes"
+        },
+        "public_facts": {
+          "year_built": 1990,
+          "year_built_source": "Assessor",
+          "body_type": "Single-Family",
+          "made": null,
+          "model": null
+        }
+      }
+    },
+    "property_images": [
+      {
+        "id": 141,
+        "url": "https://picsum.photos/id/141/400/300",
+        "alt": "Exterior of a house"
+      },
+      {
+        "id": 142,
+        "url": "https://picsum.photos/id/142/400/300",
+        "alt": "Image of the living room"
+      },
+      {
+        "id": 143,
+        "url": "https://picsum.photos/id/143/400/300",
+        "alt": "Photo of the backyard"
+      }
+    ]
+  },
+  {
+    "id": "DRE #02155678",
+    "status": "active",
+    "agent": {
+      "id": "a16",
+      "name": "Jessica Miller",
+      "phone": "+1 408 666 7777",
+      "email": "jessica@example.com"
+    },
+    "price": 1250000,
+    "overview": "Luxury 5-bedroom, 4-bathroom home in Danville. This property features a gourmet kitchen with a large island, a master suite with a walk-in closet, and a stunning backyard with a pool and hot tub. Top-rated schools and a short drive to Apple Park.",
+    "address": {
+      "addressline": "987 Blackhawk Drive",
+      "city": "Danville",
+      "state": "CA",
+      "zipcode": 94526
+    },
+    "coordinates": {
+      "latitude": 37.818276,
+      "longitude": -121.996162
+    },
+    "details": {
+      "beds": 5,
+      "baths": 4,
+      "sqft": 3200,
+      "year_built": 2005,
+      "property_type": "Single-Family",
+      "cooling": "Central",
+      "annual_property_tax_rate": 1.25,
+      "parking": {
+        "annual_houseowner_insurance": 2500,
+        "garage_y_n": true,
+        "carport_y_n": false,
+        "carport_spaces": 0
+      },
+      "interior": {
+        "bedroom_information": {
+          "bedrooms_total": 5
+        },
+        "bathroom_information": {
+          "bathrooms_total": 4
+        },
+        "heating_cooling_information": {
+          "cooling": "Central",
+          "heating": "Forced Air"
+        },
+        "room_information": {
+          "room_family_room_features": "Family Room",
+          "room_dining_room_features": "Formal Dining Room",
+          "room_kitchen_features": "Gourmet, Large Island, Pantry",
+          "appliances": "Dishwasher, Wine Cooler, Oven, Microwave, Refrigerator",
+          "flooring": "Hardwood, Tile"
+        },
+        "living_area": 3200,
+        "building_area_total": 3200,
+        "building_area_source": "Assessor",
+        "stories": 2,
+        "accessibility_features": "None"
+      },
+      "exterior": {
+        "roof": "Shingle",
+        "lot_size_source": "Assessor",
+        "pool_features": "In-Ground Pool, Hot Tub"
+      },
+      "utilities": {
+        "utilities": "Public Utilities",
+        "gas": "Public",
+        "water_source": "Public",
+        "sewer": "Connected"
+      },
+      "location": {
+        "street_number": 987,
+        "street_name": "Blackhawk",
+        "street_suffix": "Drive",
+        "unit_number": null,
+        "city": "Danville",
+        "state_province": "CA",
+        "postal_code": 94526,
+        "county_parish": "Contra Costa",
+        "mls_area_major": "Danville",
+        "cross_street": "Sycamore Valley Road",
+        "directions": "Near Sycamore Valley Road and Highway 680",
+        "elementry_school_district": "San Ramon Valley Unified",
+        "high_school_district": "San Ramon Valley Unified",
+        "hoa_information": {
+          "park_name": "Blackhawk",
+          "pets_allowed": "Yes"
+        },
+        "public_facts": {
+          "year_built": 2005,
+          "year_built_source": "Assessor",
+          "body_type": "Single-Family",
+          "made": null,
+          "model": null
+        }
+      }
+    },
+    "property_images": [
+      {
+        "id": 151,
+        "url": "https://picsum.photos/id/151/400/300",
+        "alt": "Exterior of a luxury home"
+      },
+      {
+        "id": 152,
+        "url": "https://picsum.photos/id/152/400/300",
+        "alt": "Image of a gourmet kitchen"
+      },
+      {
+        "id": 153,
+        "url": "https://picsum.photos/id/153/400/300",
+        "alt": "Photo of the backyard pool"
+      }
+    ]
+  },
+  {
+    "id": "DRE #02166789",
+    "status": "active",
+    "agent": {
+      "id": "a17",
+      "name": "Kevin Rodriguez",
+      "phone": "+1 408 888 9999",
+      "email": "kevin@example.com"
+    },
+    "price": 1500000,
+    "overview": "Stunning 5-bedroom, 4-bathroom home in San Jose with a beautiful backyard. Features a large living room, a modern kitchen with a center island, and a separate family room. Great for families and entertaining guests. Close to parks and schools.",
+    "address": {
+      "addressline": "456 Blossom Hill Road",
+      "city": "San Jose",
+      "state": "CA",
+      "zipcode": 95123
+    },
+    "coordinates": {
+      "latitude": 37.240212,
+      "longitude": -121.848831
+    },
+    "details": {
+      "beds": 5,
+      "baths": 4,
+      "sqft": 3000,
+      "year_built": 1995,
+      "property_type": "Single-Family",
+      "cooling": "Central",
+      "annual_property_tax_rate": 1.25,
+      "parking": {
+        "annual_houseowner_insurance": 1800,
+        "garage_y_n": true,
+        "carport_y_n": false,
+        "carport_spaces": 0
+      },
+      "interior": {
+        "bedroom_information": {
+          "bedrooms_total": 5
+        },
+        "bathroom_information": {
+          "bathrooms_total": 4
+        },
+        "heating_cooling_information": {
+          "cooling": "Central",
+          "heating": "Forced Air"
+        },
+        "room_information": {
+          "room_family_room_features": "Family Room",
+          "room_dining_room_features": "Formal Dining Area",
+          "room_kitchen_features": "Center Island, Pantry",
+          "appliances": "Dishwasher, Oven, Microwave, Refrigerator",
+          "flooring": "Hardwood, Carpet"
+        },
+        "living_area": 3000,
+        "building_area_total": 3000,
+        "building_area_source": "Assessor",
+        "stories": 2,
+        "accessibility_features": "None"
+      },
+      "exterior": {
+        "roof": "Composition",
+        "lot_size_source": "Assessor",
+        "pool_features": "None"
+      },
+      "utilities": {
+        "utilities": "Public Utilities",
+        "gas": "Public",
+        "water_source": "Public",
+        "sewer": "Connected"
+      },
+      "location": {
+        "street_number": 456,
+        "street_name": "Blossom Hill",
+        "street_suffix": "Road",
+        "unit_number": null,
+        "city": "San Jose",
+        "state_province": "CA",
+        "postal_code": 95123,
+        "county_parish": "Santa Clara",
+        "mls_area_major": "San Jose",
+        "cross_street": "Highway 85",
+        "directions": "Near the intersection of Blossom Hill and Highway 85",
+        "elementry_school_district": "Oak Grove",
+        "high_school_district": "San Jose Unified",
+        "hoa_information": {
+          "park_name": null,
+          "pets_allowed": "Yes"
+        },
+        "public_facts": {
+          "year_built": 1995,
+          "year_built_source": "Assessor",
+          "body_type": "Single-Family",
+          "made": null,
+          "model": null
+        }
+      }
+    },
+    "property_images": [
+      {
+        "id": 161,
+        "url": "https://picsum.photos/id/161/400/300",
+        "alt": "Exterior of a house"
+      },
+      {
+        "id": 162,
+        "url": "https://picsum.photos/id/162/400/300",
+        "alt": "Image of the living room"
+      },
+      {
+        "id": 163,
+        "url": "https://picsum.photos/id/163/400/300",
+        "alt": "Photo of the backyard"
+      }
+    ]
+  },
+  {
+    "id": "DRE #02177890",
+    "status": "active",
+    "agent": {
+      "id": "a18",
+      "name": "Maria Garcia",
+      "phone": "+1 408 999 0000",
+      "email": "maria@example.com"
+    },
+    "price": 850000,
+    "overview": "Stunning 4-bedroom, 3-bathroom home in San Jose with a beautiful backyard. Features a large living room, a modern kitchen with a center island, and a separate family room. Great for families and entertaining guests. Close to parks and schools.",
+    "address": {
+      "addressline": "789 Almaden Expressway",
+      "city": "San Jose",
+      "state": "CA",
+      "zipcode": 95120
+    },
+    "coordinates": {
+      "latitude": 37.280145,
+      "longitude": -121.890696
+    },
+    "details": {
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2400,
+      "year_built": 1990,
+      "property_type": "Single-Family",
+      "cooling": "Central",
+      "annual_property_tax_rate": 1.25,
+      "parking": {
+        "annual_houseowner_insurance": 1400,
+        "garage_y_n": true,
+        "carport_y_n": false,
+        "carport_spaces": 0
+      },
+      "interior": {
+        "bedroom_information": {
+          "bedrooms_total": 4
+        },
+        "bathroom_information": {
+          "bathrooms_total": 3
+        },
+        "heating_cooling_information": {
+          "cooling": "Central",
+          "heating": "Forced Air"
+        },
+        "room_information": {
+          "room_family_room_features": "Family Room",
+          "room_dining_room_features": "Formal Dining Area",
+          "room_kitchen_features": "Center Island, Pantry",
+          "appliances": "Dishwasher, Oven, Microwave, Refrigerator",
+          "flooring": "Hardwood, Carpet"
+        },
+        "living_area": 2400,
+        "building_area_total": 2400,
+        "building_area_source": "Assessor",
+        "stories": 2,
+        "accessibility_features": "None"
+      },
+      "exterior": {
+        "roof": "Composition",
+        "lot_size_source": "Assessor",
+        "pool_features": "None"
+      },
+      "utilities": {
+        "utilities": "Public Utilities",
+        "gas": "Public",
+        "water_source": "Public",
+        "sewer": "Connected"
+      },
+      "location": {
+        "street_number": 789,
+        "street_name": "Almaden",
+        "street_suffix": "Expressway",
+        "unit_number": null,
+        "city": "San Jose",
+        "state_province": "CA",
+        "postal_code": 95120,
+        "county_parish": "Santa Clara",
+        "mls_area_major": "San Jose",
+        "cross_street": "Blossom Hill Road",
+        "directions": "Near the intersection of Almaden Expressway and Blossom Hill Road",
+        "elementry_school_district": "San Jose Unified",
+        "high_school_district": "San Jose Unified",
+        "hoa_information": {
+          "park_name": null,
+          "pets_allowed": "Yes"
+        },
+        "public_facts": {
+          "year_built": 1990,
+          "year_built_source": "Assessor",
+          "body_type": "Single-Family",
+          "made": null,
+          "model": null
+        }
+      }
+    },
+    "property_images": [
+      {
+        "id": 171,
+        "url": "https://picsum.photos/id/171/400/300",
+        "alt": "Exterior of a house"
+      },
+      {
+        "id": 172,
+        "url": "https://picsum.photos/id/172/400/300",
+        "alt": "Image of the living room"
+      },
+      {
+        "id": 173,
+        "url": "https://picsum.photos/id/173/400/300",
+        "alt": "Photo of the backyard"
+      }
+    ]
+  },
+  {
+    "id": "DRE #02188901",
+    "status": "active",
+    "agent": {
+      "id": "a19",
+      "name": "Robert Davis",
+      "phone": "+1 408 111 2222",
+      "email": "robert@example.com"
+    },
+    "price": 950000,
+    "overview": "Stunning 4-bedroom, 3-bathroom home in San Jose with a beautiful backyard. Features a large living room, a modern kitchen with a center island, and a separate family room. Great for families and entertaining guests. Close to parks and schools.",
+    "address": {
+      "addressline": "456 Silver Creek Road",
+      "city": "San Jose",
+      "state": "CA",
+      "zipcode": 95138
+    },
+    "coordinates": {
+      "latitude": 37.280145,
+      "longitude": -121.780696
+    },
+    "details": {
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2400,
+      "year_built": 1990,
+      "property_type": "Single-Family",
+      "cooling": "Central",
+      "annual_property_tax_rate": 1.25,
+      "parking": {
+        "annual_houseowner_insurance": 1400,
+        "garage_y_n": true,
+        "carport_y_n": false,
+        "carport_spaces": 0
+      },
+      "interior": {
+        "bedroom_information": {
+          "bedrooms_total": 4
+        },
+        "bathroom_information": {
+          "bathrooms_total": 3
+        },
+        "heating_cooling_information": {
+          "cooling": "Central",
+          "heating": "Forced Air"
+        },
+        "room_information": {
+          "room_family_room_features": "Family Room",
+          "room_dining_room_features": "Formal Dining Area",
+          "room_kitchen_features": "Center Island, Pantry",
+          "appliances": "Dishwasher, Oven, Microwave, Refrigerator",
+          "flooring": "Hardwood, Carpet"
+        },
+        "living_area": 2400,
+        "building_area_total": 2400,
+        "building_area_source": "Assessor",
+        "stories": 2,
+        "accessibility_features": "None"
+      },
+      "exterior": {
+        "roof": "Composition",
+        "lot_size_source": "Assessor",
+        "pool_features": "None"
+      },
+      "utilities": {
+        "utilities": "Public Utilities",
+        "gas": "Public",
+        "water_source": "Public",
+        "sewer": "Connected"
+      },
+      "location": {
+        "street_number": 456,
+        "street_name": "Silver Creek",
+        "street_suffix": "Road",
+        "unit_number": null,
+        "city": "San Jose",
+        "state_province": "CA",
+        "postal_code": 95138,
+        "county_parish": "Santa Clara",
+        "mls_area_major": "San Jose",
+        "cross_street": "Highway 101",
+        "directions": "Near the intersection of Silver Creek and Highway 101",
+        "elementry_school_district": "San Jose Unified",
+        "high_school_district": "San Jose Unified",
+        "hoa_information": {
+          "park_name": null,
+          "pets_allowed": "Yes"
+        },
+        "public_facts": {
+          "year_built": 1990,
+          "year_built_source": "Assessor",
+          "body_type": "Single-Family",
+          "made": null,
+          "model": null
+        }
+      }
+    },
+    "property_images": [
+      {
+        "id": 181,
+        "url": "https://picsum.photos/id/181/400/300",
+        "alt": "Exterior of a house"
+      },
+      {
+        "id": 182,
+        "url": "https://picsum.photos/id/182/400/300",
+        "alt": "Image of the living room"
+      },
+      {
+        "id": 183,
+        "url": "https://picsum.photos/id/183/400/300",
+        "alt": "Photo of the backyard"
+      }
+    ]
+  },
+  {
+    "id": "DRE #02199012",
+    "status": "active",
+    "agent": {
+      "id": "a20",
+      "name": "Linda White",
+      "phone": "+1 408 333 4444",
+      "email": "linda@example.com"
+    },
+    "price": 1750000,
+    "overview": "Modern 4-bedroom, 3.5-bathroom new construction home in Los Gatos. This property boasts a sleek, contemporary design with floor-to-ceiling windows, smart home technology, and a rooftop deck with panoramic views. Located in a tranquil setting with easy access to hiking trails and downtown.",
+    "address": {
+      "addressline": "567 Oak Hill Road",
+      "city": "Los Gatos",
+      "state": "CA",
+      "zipcode": 95030
+    },
+    "coordinates": {
+      "latitude": 37.236173,
+      "longitude": -121.967584
+    },
+    "details": {
+      "beds": 4,
+      "baths": 4,
+      "sqft": 3500,
+      "year_built": 2023,
+      "property_type": "Single-Family",
+      "cooling": "Central",
+      "annual_property_tax_rate": 1.25,
+      "parking": {
+        "annual_houseowner_insurance": 3000,
+        "garage_y_n": true,
+        "carport_y_n": false,
+        "carport_spaces": 0
+      },
+      "interior": {
+        "bedroom_information": {
+          "bedrooms_total": 4
+        },
+        "bathroom_information": {
+          "bathrooms_total": 3
+        },
+        "heating_cooling_information": {
+          "cooling": "Central",
+          "heating": "Radiant Floor"
+        },
+        "room_information": {
+          "room_family_room_features": "Family Room",
+          "room_dining_room_features": "Dining Area, Open Concept",
+          "room_kitchen_features": "High-end Appliances, Quartz Countertops",
+          "appliances": "Dishwasher, Wine Cooler, Oven, Microwave, Refrigerator",
+          "flooring": "Hardwood, Tile"
+        },
+        "living_area": 3500,
+        "building_area_total": 3500,
+        "building_area_source": "Builder",
+        "stories": 2,
+        "accessibility_features": "None"
+      },
+      "exterior": {
+        "roof": "Flat",
+        "lot_size_source": "Builder",
+        "pool_features": "None"
+      },
+      "utilities": {
+        "utilities": "Public Utilities",
+        "gas": "Public",
+        "water_source": "Public",
+        "sewer": "Connected"
+      },
+      "location": {
+        "street_number": 567,
+        "street_name": "Oak Hill",
+        "street_suffix": "Road",
+        "unit_number": null,
+        "city": "Los Gatos",
+        "state_province": "CA",
+        "postal_code": 95030,
+        "county_parish": "Santa Clara",
+        "mls_area_major": "Los Gatos",
+        "cross_street": "Highway 17",
+        "directions": "Take Highway 17 exit to Los Gatos",
+        "elementry_school_district": "Los Gatos Union",
+        "high_school_district": "Los Gatos-Saratoga Union High",
+        "hoa_information": {
+          "park_name": null,
+          "pets_allowed": "Yes"
+        },
+        "public_facts": {
+          "year_built": 2023,
+          "year_built_source": "Builder",
+          "body_type": "Single-Family",
+          "made": null,
+          "model": null
+        }
+      }
+    },
+    "property_images": [
+      {
+        "id": 191,
+        "url": "https://picsum.photos/id/191/400/300",
+        "alt": "Exterior of a modern home"
+      },
+      {
+        "id": 192,
+        "url": "https://picsum.photos/id/192/400/300",
+        "alt": "Image of a contemporary kitchen"
+      },
+      {
+        "id": 193,
+        "url": "https://picsum.photos/id/193/400/300",
+        "alt": "Photo of a living room with floor-to-ceiling windows"
+      }
+    ]
+  },
+  {
+    "id": "DRE #02200123",
+    "status": "active",
+    "agent": {
+      "id": "a21",
+      "name": "Mark Wilson",
+      "phone": "+1 408 555 6666",
+      "email": "mark@example.com"
+    },
+    "price": 890000,
+    "overview": "Spacious 4-bedroom, 3-bathroom home in Gilroy with a large lot and a private pool. Features a formal dining room, a separate family room with a fireplace, and a large master suite. Perfect for a family that enjoys outdoor living.",
+    "address": {
+      "addressline": "789 Vineyard Road",
+      "city": "Gilroy",
+      "state": "CA",
+      "zipcode": 95020
+    },
+    "coordinates": {
+      "latitude": 37.005513,
+      "longitude": -121.564771
+    },
+    "details": {
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2700,
+      "year_built": 2002,
+      "property_type": "Single-Family",
+      "cooling": "Central",
+      "annual_property_tax_rate": 1.1,
+      "parking": {
+        "annual_houseowner_insurance": 1600,
+        "garage_y_n": true,
+        "carport_y_n": false,
+        "carport_spaces": 0
+      },
+      "interior": {
+        "bedroom_information": {
+          "bedrooms_total": 4
+        },
+        "bathroom_information": {
+          "bathrooms_total": 3
+        },
+        "heating_cooling_information": {
+          "cooling": "Central",
+          "heating": "Forced Air"
+        },
+        "room_information": {
+          "room_family_room_features": "Family Room, Fireplace",
+          "room_dining_room_features": "Formal Dining Room",
+          "room_kitchen_features": "Large Island, Pantry",
+          "appliances": "Dishwasher, Oven, Microwave, Refrigerator, Stove",
+          "flooring": "Hardwood, Carpet"
+        },
+        "living_area": 2700,
+        "building_area_total": 2700,
+        "building_area_source": "Assessor",
+        "stories": 2,
+        "accessibility_features": "None"
+      },
+      "exterior": {
+        "roof": "Composition",
+        "lot_size_source": "Assessor",
+        "pool_features": "In-Ground Pool"
+      },
+      "utilities": {
+        "utilities": "Public Utilities",
+        "gas": "Public",
+        "water_source": "Public",
+        "sewer": "Connected"
+      },
+      "location": {
+        "street_number": 789,
+        "street_name": "Vineyard",
+        "street_suffix": "Road",
+        "unit_number": null,
+        "city": "Gilroy",
+        "state_province": "CA",
+        "postal_code": 95020,
+        "county_parish": "Santa Clara",
+        "mls_area_major": "Gilroy",
+        "cross_street": "Monterey Street",
+        "directions": "Near the intersection of Vineyard and Monterey",
+        "elementry_school_district": "Gilroy Unified",
+        "high_school_district": "Gilroy Unified",
+        "hoa_information": {
+          "park_name": null,
+          "pets_allowed": "Yes"
+        },
+        "public_facts": {
+          "year_built": 2002,
+          "year_built_source": "Assessor",
+          "body_type": "Single-Family",
+          "made": null,
+          "model": null
+        }
+      }
+    },
+    "property_images": [
+      {
+        "id": 201,
+        "url": "https://picsum.photos/id/201/400/300",
+        "alt": "Exterior of a house"
+      },
+      {
+        "id": 202,
+        "url": "https://picsum.photos/id/202/400/300",
+        "alt": "Image of the backyard pool"
+      },
+      {
+        "id": 203,
+        "url": "https://picsum.photos/id/203/400/300",
+        "alt": "Photo of the family room"
+      }
+    ]
+  }
+]
